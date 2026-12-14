@@ -28,7 +28,7 @@
 
   function drawTerrain(ctx, px, py, s, kind, gx, gy, t) {
     var checker = (gx + gy) % 2 === 0;
-    ctx.fillStyle = checker ? '#123a4d' : '#0e3042';
+    ctx.fillStyle = checker ? '#1e607c' : '#1a5470';
     ctx.fillRect(px, py, s, s);
     // scattered ember flecks on every tile
     ctx.fillStyle = 'rgba(255,150,60,0.20)';
@@ -38,14 +38,14 @@
       ctx.beginPath(); ctx.arc(fx, fy, 1.8, 0, 7); ctx.fill();
     }
     if (kind === 'forest') {
-      ctx.fillStyle = '#0b2e2a';
+      ctx.fillStyle = '#155048';
       ctx.fillRect(px + 3, py + 3, s - 6, s - 6);
       for (var n = 0; n < 3; n++) {
         var tx = px + s * (0.28 + 0.24 * n), ty = py + s * (n % 2 ? 0.62 : 0.42);
         var th = s * 0.52;
         ctx.fillStyle = '#5a3a22';
         ctx.fillRect(tx - 3, ty, 6, s * 0.2);
-        ctx.fillStyle = n === 1 ? '#1f9d74' : '#177a5c';
+        ctx.fillStyle = n === 1 ? '#26b386' : '#1d8f6d';
         ctx.beginPath();
         ctx.moveTo(tx, ty - th);
         ctx.lineTo(tx + s * 0.17, ty + 2);
@@ -66,7 +66,7 @@
       ctx.lineTo(px + s * 0.7, py + s * 0.62);
       ctx.stroke();
     } else if (kind === 'water') {
-      ctx.fillStyle = '#0a4d8f';
+      ctx.fillStyle = '#1273c4';
       ctx.fillRect(px + 2, py + 2, s - 4, s - 4);
       ctx.strokeStyle = 'rgba(140,220,255,0.8)'; ctx.lineWidth = 3;
       for (var w = 0; w < 3; w++) {
@@ -107,7 +107,7 @@
       ctx.closePath(); ctx.fill();
       drawFlame(ctx, px + s / 2, py + s * 0.44, s * 0.27, t);
     }
-    ctx.strokeStyle = 'rgba(120,220,255,0.16)';
+    ctx.strokeStyle = 'rgba(150,230,255,0.30)';
     ctx.lineWidth = 1;
     ctx.strokeRect(px + 0.5, py + 0.5, s - 1, s - 1);
   }

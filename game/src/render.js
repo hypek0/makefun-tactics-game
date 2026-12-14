@@ -83,7 +83,7 @@
     ctx.shadowBlur = 18;
     text(ctx, 'EMBERFALL TACTICS', 78, 38, 44, '#fff3b0');
     ctx.restore();
-    text(ctx, 'Defend the Ember Shrine — 4 heroes vs 3 waves of ash-wraiths', 80, 72, 16, '#ffd9a8', 'left', BODY);
+    text(ctx, 'Every wraith shows its target — 4 heroes · 3 waves · 1 shrine · permadeath', 80, 72, 16, '#ffd9a8', 'left', BODY);
     // wave + round + shrine
     text(ctx, 'WAVE ' + state.wave + '/3', 800, 32, 30, '#ffffff', 'center');
     for (var i = 0; i < 3; i++) {
@@ -152,7 +152,7 @@
     if (state.shake > 0) {
       ctx.translate((Math.random() - 0.5) * state.shake, (Math.random() - 0.5) * state.shake);
     }
-    ctx.fillStyle = '#08182b';
+    ctx.fillStyle = '#10304d';
     rr(ctx, BOARD.x - 8, BOARD.y - 8, BOARD.t * M.W + 16, BOARD.t * M.H + 16, 14);
     ctx.fill();
     ctx.strokeStyle = '#2e6b8f'; ctx.lineWidth = 3;
@@ -269,7 +269,7 @@
   }
 
   function panelBox(ctx, y, h, title) {
-    ctx.fillStyle = 'rgba(13,26,48,0.96)';
+    ctx.fillStyle = 'rgba(24,46,78,0.96)';
     rr(ctx, PANEL.x, y, PANEL.w, h, 12); ctx.fill();
     ctx.strokeStyle = '#2e6b8f'; ctx.lineWidth = 2;
     rr(ctx, PANEL.x, y, PANEL.w, h, 12); ctx.stroke();
@@ -475,7 +475,7 @@
   }
 
   function draw(ctx, state, t) {
-    ctx.fillStyle = '#0a1428';
+    ctx.fillStyle = '#162a47';
     ctx.fillRect(0, 0, VIEW_W, VIEW_H);
     // drifting embers behind everything
     for (var i = 0; i < 36; i++) {

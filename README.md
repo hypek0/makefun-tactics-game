@@ -4,10 +4,11 @@
 [![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hypek0/makefun-tactics-game/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty)
 [![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hypek0/makefun-tactics-game/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty)
 
-The ash is coming for the Ember Shrine, and only four heroes stand in its
-way. Hold a seeded 10×8 battlefield through three waves of ash-wraiths —
-the last led by the Ashlord himself — knowing a fallen hero never gets
-back up this run, and if the shrine burns, everything burns with it.
+Every wraith shows its target. In Emberfall Tactics, 4 heroes hold 1 Ember
+Shrine through 3 waves on a seeded 10×8 battlefield, each wraith wearing
+an intent badge naming the hero or shrine it strikes next. Damage forecasts
+show hit and crit chance before you commit, forest cover, high ground and
+flanking shift the odds, and permadeath means a fallen hero never gets back up.
 
 ![Emberfall Tactics mid-battle](screenshots/1-cover.jpg)
 
